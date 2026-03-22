@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seethaladevi Transport</title>
+
+<style>
+
+/* Background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dbeafe, #f3e8ff);
+}
+
+/* Header */
+header {
+    background: #0f172a;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Hero */
+.hero {
+    background: url('lorry1.jpg') center/cover no-repeat;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero h1 {
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Sections */
+.section {
+    padding: 30px;
+    text-align: center;
+    background: rgba(255,255,255,0.85);
+    margin: 15px;
+    border-radius: 12px;
+}
+
+/* Services */
+.services, .gallery, .reviews, .premium-services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Colored Service Boxes */
+.box {
+    margin: 10px;
+    padding: 20px;
+    width: 220px;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.box:hover { transform: scale(1.05); }
+
+.service1 { background: linear-gradient(to right, #36d1dc, #5b86e5); }
+.service2 { background: linear-gradient(to right, #ff9966, #ff5e62); }
+.service3 { background: linear-gradient(to right, #56ab2f, #a8e063); }
+.service4 { background: linear-gradient(to right, #f7971e, #ffd200); }
+
+/* Gallery */
+.gallery img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 10px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Reviews */
+.review-box {
+    background: #fff;
+    margin: 10px;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+.review-btn {
+    padding: 10px 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Premium Cards */
+.premium-box {
+    background: #f9fafb;
+    margin: 15px;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.premium-box:hover { transform: translateY(-5px); }
+
+.icon {
+    background: red;
+    color: white;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.premium-box a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: black;
+    border-bottom: 2px solid red;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Seethaladevi Transport</h1>
+<p>Reliable & Safe Goods Transport</p>
+</header>
+
+<div class="hero">
+<h1>On-Time Delivery | Safe Handling | 24/7 Service</h1>
+</div>
+
+<div class="section">
+<h2>About Us</h2>
+<p>18+ years experience. Managed by Thangaraja (Ramesh).</p>
+</div>
+
+<div class="section">
+<h2>Our Services</h2>
+<div class="services">
+<div class="box service1">Goods Transport</div>
+<div class="box service2">Packers & Movers</div>
+<div class="box service3">Long Distance transport</div>
+<div class="box service4">24/7 Service</div>
+</div>
+</div>
+
+<!-- Premium Section -->
+<div class="section">
+<h2>Exclusive Packers and Movers Services</h2>
+
+<div class="premium-services">
+
+<div class="premium-box">
+<div class="icon">🚛</div>
+<h3>Loading & Unloading</h3>
+<p>Safe handling of heavy and fragile items.</p>
+<a href="#">View Loading & Unloading</a>
+</div>
+
+<div class="premium-box">
+<div class="icon">🏠</div>
+<h3>House Shifting</h3>
+<p>Fast and secure home relocation services.</p>
+<a href="#">View House Shifting</a>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Our Vehicles</h2>
+<div class="gallery">
+<img src="lorry1.jpg.jpeg">
+<img src="lorry2.jpg.jpeg">
+<img src="lorry3.jpg.jpeg">
+</div>
+</div>
+
+<div class="section">
+<h2>Customer Reviews</h2>
+
+<div class="reviews">
+<div class="review-box">
+<p>⭐⭐⭐⭐⭐</p>
+<p>Very safe and on-time delivery!</p>
+</div>
+</div>
+
+<button class="review-btn" onclick="addReview()">Add Review</button>
+</div>
+
+<div class="section">
+    <h2>Areas Covered</h2>
+    <p>Tamil Nadu & pondicherry</p>
+</div>
+
+<div class="section">
+    <h2>Contact Us</h2>
+    <p>📍 LBS Road, Kumbakonam</p>
+    <p>📞 9944392161</p>
+
+    <a class="btn" href="tel:9944392161">Call Now</a>
+    <a class="btn" href="https://wa.me/919944392161">WhatsApp</a>
+</div>
+<footer>
+<p>© 2026 Seethaladevi Transport</p>
+</footer>
+
+<script>
+function addReview() {
+let name = prompt("Name:");
+let review = prompt("Review:");
+let rating = prompt("Rating 1-5:");
+
+let stars = "⭐".repeat(rating);
+
+let box = document.createElement("div");
+box.className = "review-box";
+
+box.innerHTML = `<p>${stars}</p><p>${review}</p><h4>- ${name}</h4>`;
+
+document.querySelector(".reviews").appendChild(box);
+}
+</script>
+
+</body>
+</html>
